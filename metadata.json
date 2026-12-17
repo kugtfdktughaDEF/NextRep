@@ -1,0 +1,6 @@
+{
+  "name": "NEXTREP | Elite Basketball Performance",
+  "description": "Structured 4-week basketball development program tailored to your position, equipment, court environment, and athletic goals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
